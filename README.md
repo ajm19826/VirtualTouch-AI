@@ -33,7 +33,7 @@ Build 15 targets macOS 11 and later using Apple hand pose APIs available on macO
 - Bottom-right draggable/resizable session overlay
 - End Session control
 - Tutorial and diagnostics pages
-- Local calibration storage; no network or telemetry
+- Local calibration storage; no app-operated analytics or cloud-AI integration
 
 ## Setup Guides
 
@@ -63,4 +63,4 @@ Package the app:
 
 ## Privacy
 
-Camera frames, pose landmarks, calibration samples, and voice processing remain on the user's computer. The app does not upload personal data or use cloud AI services.
+Camera frames and hand-pose landmarks are processed locally with Apple Vision, and calibration data is stored locally. Voice commands use Apple's Speech framework; this app does not require on-device recognition, so speech processing may use Apple-provided services depending on OS support and settings. The repository contains no app-operated analytics or cloud-AI integration. Review Apple's current Speech privacy information and macOS settings before enabling voice commands.
